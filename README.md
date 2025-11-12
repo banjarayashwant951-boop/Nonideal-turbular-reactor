@@ -22,7 +22,7 @@ Analyzed temperature and concentration profiles to study reactor stability and o
 
 🧩 Tools & Fundamentals
 
-Software Console: Python / MATLAB
+Software : Console
 
 Fundamentals Applied: Reaction engineering kinetics, heat transfer, and fluid transport phenomena
 
